@@ -32,5 +32,5 @@ This project was created to practice JavaScript concepts such as:
 If both choices are the same, the game is a draw.
 
 
-Try Game - 🎮 **[Play Game..](https://ishwar261-oss.github.com/Stone-Paper-Scissors)**
+Try Game - 🎮 **[Play Game..](https://ishwar261-oss.github.io/Stone-Paper-Scissors/)**
 ## Author : Idzz
