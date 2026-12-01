@@ -1,66 +1,212 @@
 * {
-    margin: 0px;
-    padding: 0px;
-    text-align: center;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-h1 {
-    background-color: #081b31;
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #101322;
+    font-family: 'Segoe UI', sans-serif;
     color: white;
-    height: 5rem;
+    padding: 20px;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 650px;
+    background: #191e32;
+    padding: 40px 30px;
+    border-radius: 24px;
     text-align: center;
-    line-height: 5rem;
+    border: 1px solid #303750;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
 }
 
-.choices {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 3rem;
-    margin-top: 5rem;
+header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
 }
 
-.choice {
-    height: 165px;
-    width: 165px;
-    border-radius: 50%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+header h1 span {
+    color: #8b7cff;
 }
 
-.choice:hover {
-    background-color: #081b31;
-    cursor: pointer;
+header p {
+    color: #9da6bd;
+    font-size: 14px;
 }
 
-img {
-    height: 150px;
-    width: 150px;
-    object-fit: cover;
-    border-radius: 50%;
-}
+/* Score Board */
 
 .score-board {
     display: flex;
     justify-content: center;
     align-items: center;
-    font-size: 2rem;
-    margin: 3rem;
-    gap: 5rem;
+    gap: 45px;
+    margin: 40px 0;
 }
 
-#user-score,
-#computer-score {
-    font-size: 4rem;
+.score {
+    background: #232a42;
+    padding: 20px 35px;
+    border-radius: 16px;
+    min-width: 140px;
+}
+
+.score-icon {
+    font-size: 27px;
+}
+
+.score h3 {
+    color: #aab3ca;
+    margin: 8px 0;
+    font-size: 15px;
+}
+
+.score p {
+    font-size: 36px;
+    font-weight: bold;
+    color: #9a8cff;
+}
+
+.vs {
+    color: #818ba5;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Choices */
+
+.choose-text {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.choice {
+    width: 125px;
+    height: 125px;
+    border: 2px solid #343c58;
+    border-radius: 18px;
+    background: #232a42;
+    color: white;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.choice span {
+    display: block;
+    font-size: 43px;
+    margin-bottom: 8px;
+}
+
+.choice p {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.choice:hover {
+    transform: translateY(-8px);
+    background: #33345b;
+    border-color: #8b7cff;
+    box-shadow: 0 10px 25px rgba(139, 124, 255, 0.2);
+}
+
+.choice:active {
+    transform: scale(0.94);
+}
+
+.result-box {
+    margin-top: 35px;
+    padding: 17px;
+    background: #232a42;
+    border-radius: 12px;
+    transition: 0.3s;
 }
 
 #msg {
-    background-color: #081b31;
+    font-size: 16px;
+    font-weight: 600;
+    color: #c1c9dc;
+}
+
+.computer-choice {
+    margin-top: 18px;
+    font-size: 14px;
+    color: #929db5;
+}
+
+#computer-pick {
+    color: #a99cff;
+    font-weight: bold;
+    margin-left: 5px;
+    text-transform: capitalize;
+}
+
+#reset-btn {
+    margin-top: 28px;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 10px;
+    background: #7865ed;
     color: white;
-    font-size: 2rem;
-    margin-top: 5rem;
-    display: inline;
-    padding: 1rem;
-    border-radius: 1rem;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+#reset-btn:hover {
+    background: #9485ff;
+    transform: translateY(-3px);
+}
+
+footer {
+    margin-top: 35px;
+    font-size: 12px;
+    color: #707c98;
+}
+
+
+
+@media (max-width: 500px) {
+
+    .game-container {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .score-board {
+        gap: 15px;
+    }
+
+    .score {
+        min-width: 105px;
+        padding: 15px;
+    }
+
+    .choices {
+        gap: 10px;
+    }
+
+    .choice {
+        width: 100px;
+        height: 110px;
+    }
+
+    .choice span {
+        font-size: 35px;
+    }
 }

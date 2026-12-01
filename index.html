@@ -4,52 +4,76 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Rock Paper Scissors</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <h1>Rock Paper Scissors</h1>
+    <div class="game-container">
 
-    <div class="choices">
+        <header>
+            <h1>Rock <span>Paper</span> Scissors</h1>
+            <p>Choose your move and beat the computer!</p>
+        </header>
 
-        <div class="choice" id="rock">
-            <img src="./images/rock.png" alt="Rock">
+        <section class="score-board">
+
+            <div class="score">
+                <span class="score-icon">👤</span>
+                <h3>You</h3>
+                <p id="user-score">0</p>
+            </div>
+
+            <div class="vs">VS</div>
+
+            <div class="score">
+                <span class="score-icon">🤖</span>
+                <h3>Computer</h3>
+                <p id="computer-score">0</p>
+            </div>
+
+        </section>
+
+        <h2 class="choose-text">Make Your Move</h2>
+
+        <section class="choices">
+
+            <button class="choice" id="rock">
+                <span>✊</span>
+                <p>Rock</p>
+            </button>
+
+            <button class="choice" id="paper">
+                <span>✋</span>
+                <p>Paper</p>
+            </button>
+
+            <button class="choice" id="scissors">
+                <span>✌️</span>
+                <p>Scissors</p>
+            </button>
+
+        </section>
+
+        <div class="result-box">
+            <p id="msg">Choose your move to start playing!</p>
         </div>
 
-        <div class="choice" id="paper">
-            <img src="./images/paper.png" alt="Paper">
+        <div class="computer-choice">
+            Computer chose:
+            <span id="computer-pick">---</span>
         </div>
 
-        <div class="choice" id="scissors">
-            <img src="./images/scissors.png" alt="Scissors">
-        </div>
+        <button id="reset-btn">↻ Restart Game</button>
 
-    </div>
+        <footer>
+            Rock Paper Scissors
+        </footer>
 
-    <div class="score-board">
-
-        <div class="score">
-            <p id="user-score">0</p>
-            <p>You</p>
-        </div>
-
-        <div class="score">
-            <p id="computer-score">0</p>
-            <p>Computer</p>
-        </div>
-
-    </div>
-
-    <div class="msg-container">
-        <p id="msg">Play Your Move</p>
     </div>
 
     <script src="script.js"></script>
-
 </body>
 
 </html>
